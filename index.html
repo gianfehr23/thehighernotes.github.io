@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Higher Notes: Spotify Edition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game-container">
+        <h1 class="title">The Higher Notes</h1>
+        <div class="scores">
+            <h2 id="scoreText" class="score-text">Score: 0</h2>
+            <h2 id="highScoreText" class="score-text">Highscore: 0</h2>
+        </div>
+
+        <div class="cards-container">
+            <div id="artist1-card" class="artist-card">
+                <img id="artist-img1" class="artist-img" src="" alt="Artista 1">
+                <h3 id="artist-name1" class="artist-name"></h3>
+                <p class="artist-question-text">monthly listeners</p>
+                <p id="stat-value1" class="stat-value"></p>
+            </div>
+
+            <div class="vs-divider">VS</div>
+
+            <div id="artist2-card" class="artist-card">
+                <img id="artist-img2" class="artist-img" src="" alt="Artista 2">
+                <h3 id="artist-name2" class="artist-name-bottom"></h3>
+                
+                <div id="artist2-question" class="artist2-state">
+                    <h3 class="artist-question-text">monthly listeners</h3>
+                    <div class="buttons">
+                        <button id="more-btn" class="more-btn">Higher</button>
+                        <button id="less-btn" class="less-btn">Lower</button>
+                    </div>
+                </div>
+
+                <div id="artist2-stats" class="artist2-state hidden">
+                    <p class="artist-question-text">monthly listeners</p>
+                    <p id="stat-value2" class="stat-value"></p>
+                    <p id="artist-name2-stats" class="stat-label"></p>
+                </div>
+            </div>
+        </div>
+
+        <div id="feedback-icon" class="hidden">
+            <span id="correct-checkmark">✓</span>
+            <span id="incorrect-cross">✗</span>
+        </div>
+
+    </main>
+
+    <div id="end-screen" class="end-screen hidden">
+        <div id="end-screen-gif" class="end-screen-gif"></div>
+        <div class="overlay"></div>
+        <div class="end-content">
+            <h2 id="end-screen-message"></h2>
+            <p id="your-score-text"></p>
+            <p id="your-highscore-text"></p>
+            <button id="play-again-btn" class="play-again-btn">Play Again </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
